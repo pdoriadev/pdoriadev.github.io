@@ -1,66 +1,304 @@
-<!doctype html>
-<html lang="en-US">
-	<head>
-		<meta charset="utf-8" />
-		<!-- Clears website cache. Good for fast iteration. Should probably remove later. -->
-		<!-- https://stackoverflow.com/questions/24851824/how-long-does-it-take-github-page-to-update-after-changing-index-html -->
-		<meta http-equiv='cache-control' content='no-cache'> 
-		<meta http-equiv='expires' content='0'> 
-		<meta http-equiv='pragma' content='no-cache'>
-		<!-- Prevents mobile browsers from rendering pages wider than the viewport and then shrinking them down. -->
-		<!-- 'meta' tag - for special metdata. The attribute picks what type of metadata (i.e. name, http-equiv, charset, itemprop). -->
-		<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-		<link href="index.css" rel="stylesheet" />
-		<title>Peter Doria | Game Engineer, Designer</title>
-		<meta name="Peter Doria | Game Engineer, Designer" 
-	</head>
-		<body>
-			<!-- Top Page Paragraph -->
-			<div class="banner">
-				<header>
-					<img src="LeavesFromTheVine.jpg" alt="Test Image" >
-					<a href="https://youtu.be/dQw4w9WgXcQ?si=P0PEYGNmaPeCmcWk">
-						<h2>Peter Doria</h2></a>
-					<h4>Game Programmer, Designer</h4> 
-				</header>
-			</div>
-			<!-- END Top of Page Paragraph -->
-			<div class="section">
-				<h2>Projects</h2>
-					<div class="project">
-						<h3>WaxHeart - Level, Technical Designer</h3>
-						<p>A 3D Adventure Game - platforming, puzzles, story</p>
-						<p> PUT CONTENT HERE SHOWING WHAT I DID AND MY DEVELOPMENT PROCESS.</p>
-					</div>
-					<div class="project">
-						<h3>GravityAce - Level Designer</h3>
-						<p>A 2D Action Game - High Action, Light puzzles, Light Story</p>
-						<p> PUT CONTENT HERE SHOWING WHAT I DID AND MY DEVELOPMENT PROCESS.</p>
-					</div>
-			</div>
-			<!-- Skills Section -->
-			<!-- Commenting out skills section for now.
-			<div class="skills">
-				<ul>    
-					<li>Unity</li>
-					<li>Blender</li>
-					<li>Git + Command Line</li>
-					<li>Shader Programming - hlsl</li>
-					<li>C#, Python, C++</li>
-					<li>Level Design</li>
-					<ul>
-						<li>Third Person Action/Adventure/Plaformer</li>
-						<li>Puzzle</li>
-						<li>Stealth</li>
-					</ul>
-				</ul>
-			</div>
-			-->
-			<!-- END Skills Section -->
-			<a href="https://youtu.be/dQw4w9WgXcQ?si=P0PEYGNmaPeCmcWk">
-				<h2>For Maisen<h2></a>
-			<footer>
-				<p>&copy; Millenia Yeast</p>
-			</footer>
-		</body>
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml"> <!-- type of html -->  
+    
+<head>
+    <title>Peter Brioche Portfolio</title> <!-- displayed for engine search results --> 
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" media="screen" href="css/style.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<header>
+    <!-- Logo -->
+    <div class="logo">
+        <img src="images/PETER.png" width="75" alt="Peter Studios Logo">
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="main-navigation">
+        <h2>Luke Frisbee</h2>
+    </nav>
+
+    <!-- Contact Section -->
+    <div class="contact-icons">
+        <!-- Desktop Icons -->
+        <a href="https://www.linkedin.com/in/peterdoria/" target="_blank" aria-label="Linkedin">
+            <img src="images/linkedin.png" class="white-icon" alt="LinkedIn Icon" width="35" height="35">
+        </a>
+        <a href="https://github.com/pdoriadev/" target="_blank" aria-label="Github">
+            <img src="images/GitHub_Invertocat_White.png" class=white-icon" alt="Github Icon" width="35" height="35">
+        </a>
+        <a href="mailto:pdoriadev.com" target="_blank" aria-label="Email">
+            <img src="images/envelope.png" class="white-icon" alt="Email Icon" width="35" height="35">
+        </a>
+    </div>
+
+    <!-- Contact Dropdown for Mobile -->
+    <div class="contact-dropdown">
+        <button class="dropdown-toggle">Contact</button>
+        <div class="dropdown-content">
+            <a href="https://www.linkedin.com/in/peterdoria/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/pdoriadev/" target="_blank">GitHub</a>
+            <a href="mailto:pdoriadev@gmail.com" target="_blank">Email</a>
+        </div>
+    </div>
+</header>
+
+
+<body>
+    <section id = "About Me" class="container">
+        <h1>Hi, I'm Peter.</h1>
+    <div class="about-me">
+        <p> I like games that add years to people's lives - funny games, think-y games, and games with thoughtful writing. </p>
+        <p> As an indie dev, I have designed and implemented complex action combat and puzzle systems. I have mentored level designers. I have produced.</p>
+        <p> I aspire to be scope well, to have fun, and finish games. To make games sustainably and meaingfully.</p>
+        <p class="quote">"Curiosity opens the mind, empathy opens the heart.<br>Separate, they are sparks. Together, they are fire."</p>
+
+        <!-- <p>I’m all about turning ideas into something real and getting them into people’s hands, quickly and thoughtfully. Speed and quality aren’t opposites; in fact, they go hand in hand. Quality comes from smart prioritization, focusing on what matters most, while moving fast keeps momentum alive and creates space for valuable feedback.</p> -->
+        <!-- <p>I’m all about turning ideas (like a duck detective solving puzzles) into something real and getting them into people’s hands, quickly and thoughtfully. Speed and quality aren’t opposites; in fact, they go hand in hand. Quality comes from smart prioritization, focusing on what matters most, while moving fast keeps momentum alive and creates space for valuable feedback.</p> -->
+    
+    </div>
+    </section>
+
+    <!-- <section id="skills" class="container">
+        <h2>Skills</h2>
+        <div class = "skill-row">
+            <span class="skill-box">C++</span>
+            <span class="skill-box">Vulkan</span>
+            <span class="skill-box">C#</span>
+            <span class="skill-box">Unity</span>
+            <span class="skill-box">GLSL</span>
+            <span class="skill-box">HLSL</span>
+            <span class="skill-box">Cmake</span>
+            <span class="skill-box">Cmake</span>
+        </div>
+    </section> -->
+
+    <!-- Released Games -->
+     <section id="Projects" class="container">
+        <h1>Released Games</h1>
+        <div class="row">
+
+            <!-- Quacking The Case -->
+            <div class="grid-element">
+                <video disablePictureInPicture loop muted playsinline preload="auto" class="video-responsive" poster="images/QuackingTheCase_GameplayScreenshot.jpg">
+                    <source src="videos/QuackingTheCase-Trailer.mp4" type="video/mp4">
+                </video>
+                <div class="dark-background project-description">
+                    <h2>Quacking The Case</h2>
+                    <p>Demo out now! · Full release 2026</p>
+                    <p>Step into the webbed feet of Detective Gregory Steel, Featherdale’s top duck detective, and unravel a mystery in this quirky string-pulling logic game.</p>
+                    <p>Made in Unity</p>
+                    <p class="bottom-note"><a href="https://store.steampowered.com/app/3156700/Quacking_The_Case/" target="_blank">Play on Steam →</a></p>
+                    <!-- <ul>
+                        <li>
+                            <b>Tools:</b> C#, Unity Engine
+                        </li>
+                        <li>
+                            <b>Link: </b><a href="https://store.steampowered.com/app/3156700/Quacking_The_Case/" target="_blank">https://store.steampowered.com/app/3156700/Quacking_The_Case</a>
+                        </li> 
+                    </ul> -->
+                </div>
+            </div>
+
+            <!-- The Last Elixir -->
+             <div class="grid-element">
+                <video disablePictureInPicture loop muted playsinline preload="auto" class="video-responsive" poster="images/TheLastElixir.jpg">
+                    <source src="videos/TheLastElixir_Website.mp4" type="video/mp4">
+                </video>
+                <div class="dark-background project-description">
+                    <h2>The Last Elixir</h2>
+                    <p>Out now on Steam!</p>
+                    <p>You are a journeyman alchemist: experiment to learn the secrets of the alchemical sciences, and leverage them to produce a diverse menu of potions for a procession of weird and spooky customers in this compact narrative puzzle experience.</p>
+                    <p>Made in Unity</p>
+                    <p class="bottom-note"><a href="https://store.steampowered.com/app/4041890/The_Last_Elixir/" target="_blank">Play on Steam →</a></p>
+                    <!-- <ul>
+                        <li>
+                            <b>Tools:</b> C#, Unity Engine
+                        </li>
+                        <li>
+                            <b>Link: </b><a href="https://store.steampowered.com/app/3156700/Quacking_The_Case/" target="_blank">https://store.steampowered.com/app/3156700/Quacking_The_Case</a>
+                        </li> 
+                    </ul> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="Projects" class="container">
+        <h1>Projects</h1>
+        <div class="row">
+            <!-- Vulkan Engine -->
+            <div class="grid-element">
+                <img src="images/editorUI.png" alt="Engine UI" class="video-responsive">
+                <div class="project-description dark-background">
+                    <h2>Vulkan Game Engine</h2>
+                    <p>
+                       Custom C++ game engine built with Vulkan and ECS (EnTT), featuring an ImGui editor for real-time debugging and shader tuning. Optimized GPU workloads using descriptor sets and command buffers, with performance profiling via RenderDoc and Vulkan validation layers.
+                       <!-- <a href="https://github.com/LukeFrisbee/Frisbee_Engine" target="_blank">View on Github →</a> -->
+                    </p>
+                    <p>Made in C++, GLSL, and CMAKE</P>
+                    <p class="bottom-note"><a href="https://github.com/LukeFrisbee/Frisbee_Engine" target="_blank">View on Github →</a></p>
+                    <!-- <ul>
+                        <li><b>Tools:</b> C++, Vulkan, GLSL, CMake</li>
+                        <li><b>Link: </b><a href="https://github.com/LukeFrisbee/Frisbee_Engine" target="_blank">https://github.com/LukeFrisbee/Frisbee_Engine</a></li>
+                    </ul> -->
+                </div>
+            </div>
+
+            <!-- Velocity Matrix -->
+            <div class="grid-element">
+                <video disablePictureInPicture loop muted playsinline preload="auto" class="video-responsive">
+                    <source src="videos/RouglikeSpaceShipClip.mp4" type="video/mp4">
+                </video>
+                <div class="project-description dark-background">
+                    <h2>Velocity Matrix</h2>
+                    <p>Velocity Matrix is a 3D spaceflight prototype focused on speed, control, and cinematic motion. It showcases iterative work on flight systems, physics tuning, and player feedback design.
+                    </p>
+                    <p>Made in Unity</p>
+                    <p class="bottom-note"></p>
+                    <!-- <ul>
+                        <li><b>Tools: </b>C#, Unity</li>
+                    </ul> -->
+                </div>
+            </div>
+
+            <!-- Battleship -->
+            <div class="grid-element">
+                <video disablePictureInPicture loop muted playsinline preload="auto" class="video-responsive">
+                    <source src="videos/BattleshipClip.mp4" type="video/mp4">
+                </video>
+                <div class="project-description dark-background">
+                    <h2>Battleship Simulation</h2>
+                    <p>
+                        Built for Concordia University Irvine, this project helps students learn algorithm design. It loads student-created DLLs containing their Battleship-playing algorithms, visualizes their strategies, and enables friendly competition to make learning more engaging.
+                    </p>
+                    <p>Made in Unity</p>
+                    <!--
+                    <ul>
+                        <li><b>Tools:</b> C#, Unity</li>
+                    </ul> -->
+                </div>
+            </div>
+
+            <div class="grid-element">
+                <video disablePictureInPicture loop muted playsinline preload="auto" class="video-responsive" poster="images/ArcOfTime.png">
+                    <source src="videos/ArcOfTimeTrailer.mp4" type="video/mp4">
+                </video>
+                <div class="project-description dark-background">
+                    <h2>Arc of Time</h2>
+                    <p>
+                        Arc of Time is a puzzle platformer game built for the Brackeys Game Jam 2020. With a bow that bends time itself, you unravel puzzles and hurl your enemies back into the past.
+                        <!-- <a href="https://game-jam-peeps.itch.io/arc-of-time" target="_blank">View on Itch →</a> -->
+                    
+                    </p>
+                    <p>
+                        Made in Unity
+                    </p>
+                    <p class="bottom-note"><a href="https://game-jam-peeps.itch.io/arc-of-time" target="_blank">Play on Itch →</a></p>
+                    <!--
+                    <ul>
+                        <li><b>Tools:</b> C#, Unity</li>
+                    </ul> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section id = "Beliefs">
+        <div class="row">
+            <div class="dark-background full-width-box">
+                <h2>I Believe:</h2>
+                <ul>
+                    <li>
+                        <b>Empathy is the heart of great design.</b><p>Creating something meaningful starts with stepping into the player’s world, seeing through their eyes and understanding their needs. True player experiences aren’t contrived; they emerge from observing and learning how players engage with your game.</p>
+                    </li>   
+                    <li><b>Creativity and logic are inseparable.</b><br>
+                        <p>Great games emerge when imagination tests logic, and logic gives structure to imagination. By balancing these elements, we create experiences that feel intuitive yet captivating.</p></li>
+                    <li><b>Simplicity amplifies impact.</b><br>
+                        <p>Every element in a game should serve a purpose, helping players focus on the experience rather than the mechanics. Simplicity isn’t about removing complexity, it’s about distilling ideas to their most impactful form.</p></li>
+                </ul>
+            </div>
+        </div>
+    </section> -->
+
+    <div style="margin-top: 200px; margin-bottom: 200px; margin-left: 20px; margin-right: 20px">
+        <h2 style="text-align: center;"> Looking for a game developer or designer? <a href="mailto:lukebfrisbee@gmail.com" target="_blank">Let’s talk →</a></h1>
+    </div>
+
+    <!-- Footer -->
+    <section id="footer">
+        <div class="footer">
+            <span>&copy; 2026 Luke Frisbee </span>
+        </div>
+    </section>
+
+
+    <script>
+        // Select all grid elements
+        const gridElements = document.querySelectorAll('.grid-element');
+        const isMobile = window.innerWidth <= 662;
+
+        if (!isMobile)
+        {
+            // Loop through each grid element
+            gridElements.forEach(gridElement => {
+                const video = gridElement.querySelector('video');
+                
+                // Ensure there's a video inside the grid element
+                if (video) {
+                    // For desktop: Play the video on hover
+                    gridElement.addEventListener('mouseenter', () => {
+                        video.play();
+                    });
+
+                    gridElement.addEventListener('mouseleave', () => {
+                        video.pause();
+                    });
+                }
+            });
+        }
+
+        if (isMobile)
+        {
+            document.addEventListener("DOMContentLoaded", () => {
+                const videos = document.querySelectorAll("video");
+
+                const handleVideoPlayback = () => {
+                    videos.forEach((video) => {
+                        const rect = video.getBoundingClientRect();
+                        const isVisible = rect.top < window.innerHeight && rect.bottom > 0;
+
+                        if (isVisible) {
+                            if (video.paused) video.play(); // Play when video is visible
+                        } else {
+                            if (!video.paused) video.pause(); // Pause when video is not visible
+                        }
+                    });
+                };
+
+                // Run on page load and whenever the user scrolls
+                handleVideoPlayback();
+                window.addEventListener("scroll", handleVideoPlayback);
+
+                // Optional: Run on resize for better responsiveness
+                window.addEventListener("resize", handleVideoPlayback);
+            });
+        }
+    </script>
+</body>
 </html>
+
+
