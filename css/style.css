@@ -140,6 +140,9 @@ ul {
     background-color: var(--dark-background-color);
     border-radius: 8px; /* Rounded corners for cards */
     transition: transform 0.3s ease;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
 }
 
 .grid-element:hover {
@@ -150,6 +153,11 @@ ul {
     width: 100%;
     border-radius: 8px 8px 0 0; /* Only top corners rounded */
 }
+
+table {
+  align="left";
+}
+
 
 a {
     color: var(--accent-color);
