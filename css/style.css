@@ -2,7 +2,7 @@
     --accent-color: #0073e6; /* Accent color for links and hover effects */
     --hover-accent-color: #82caff; /* Lighter accent color for hover */
     --divider-color: #555555; /* Subtle divider color */
-    --dark-background-color: #232323; /* Dark background color */
+    --dark-background-color: #331518; /* Dark background color */
     --header-height: 60px; /* Define header height as a variable */
     --header-color: #232323;
 }
@@ -10,7 +10,7 @@
 body {
     background-color: #121212;
     color: #ffffff;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Roboto', sans-serif;
     line-height: 1.7; /* Improved readability for body text */
     padding-top: calc(var(--header-height) + 40px);
     margin: 0;
@@ -18,7 +18,7 @@ body {
 
 h1, h2 {
     color: #ffffff;
-    font-family: 'Fira Sans', sans-serif; /* Distinct font for headings */
+    font-family: 'Roboto', sans-serif; /* Distinct font for headings */
 }
 
 h1 {
