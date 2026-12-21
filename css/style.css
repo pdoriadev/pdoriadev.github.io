@@ -45,19 +45,30 @@ h3 {
 
 p {
     font-size: 1.2rem;
-    margin: 0.5rem 0;
+    margin: 0.2rem 0.2rem 0;
+    padding: 0;
+    border: 0;
+}
+
+ol {
+  padding: 0 0 0 2rem /* top right bottom left*/
 }
 
 ul {
-    margin: 0;
+  margin: 0 0; /*top/bottom right/left*/
 }
+
+table {
+  align="left";
+}
+
 
 .about-me {
        /* background-color: var(--dark-background-color); */
     border-radius: 8px; /* Rounded corners for a modern look */
     background-color: var(--dark-background-color);
     grid-column: span 2;
-     padding: 15px 30px; /* 15px top/bottom, 20px left/right */
+    padding: 15px 30px; /* 15px top/bottom, 20px right/left*/
 }
 
 .about-me p {
@@ -152,10 +163,6 @@ ul {
 .video-responsive, .img-box img {
     width: 100%;
     border-radius: 8px 8px 0 0; /* Only top corners rounded */
-}
-
-table {
-  align="left";
 }
 
 
