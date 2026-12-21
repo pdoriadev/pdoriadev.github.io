@@ -116,9 +116,15 @@
     </section>
 
     <!-- Resume --> 
-    <section>
-      <h1><a href="downloads/resume.pdf" target="_blank">-- Resume PDF</a></h1>
-<!--				<iframe id="resume" title="Resume | Peter Doria" margin-left="200" width=1 height="800" src="downloads/resume.pdf"></iframe>
+    <section class="container">
+      <div class=grid-element>
+        <h1>Resumes</h1>
+        <p><a href="downloads/resume.pdf" target="_blank">Resume - Game Developer, Designer</a></p>
+        <iframe id="resume" title="Resume | Peter Doria" width="auto" height="800rem" src="downloads/resume.pdf"></iframe>
+<!-- <iframe id="resume" title="Resume | Peter Doria" width="auto" height="800" src="downloads/resume.pdf"></iframe>
+      </div>
+
+<!--
           <div class="grid-element">
             <div class="dark-background project-description">
             </div>
@@ -126,15 +132,20 @@
 -->
     </section>
 
+    <div style="margin-top: 200px; margin-bottom: 200px; margin-left: 20px; margin-right: 20px">
+        <h2 style="text-align: center;"> Looking for a game developer or designer? <a href="mailto:pdoriadev@gmail.com" target="_blank">Let’s talk →</a></h1>
+    </div>
+
+
     <!-- Design Process -->
     <section id="Design Process" class="container">
-      <h1>Process</h1>
+      <h1>WaxHeart Level Design Process - Factory</h1>
       <div> <!-- Process chapters -->
-        <h2>Factory - The Last Big Puzzle Space of WaxHeart</h2>
-        <p><i>"... Over lifetimes of additional construction, its metal and concrete grew into a deep abyss... Today, the factory is as if hell fell asleep - a limbo, rusting and grim." - excerpt from Factory High-level Description</i>
-        </p>
-        <h3>What I Did</h3>
+        <div class=grid-element>
+          <h2><i>"... Over lifetimes of additional construction, its metal and concrete grew into a deep abyss... Today, the factory is as if hell fell asleep - a limbo, rusting and grim." - excerpt from Factory High-level Description</i>
+        </div>
 
+        <h2>What I Did</h2>
         <!-- System Design -->
         <div class=grid-element>
           <h3>System Design</h3>
@@ -150,7 +161,7 @@
             <br> Examples Below:
           </p>
           <p><i>"Use Platform To Obstruct Light" - First Layout</i></p>
-          <img src="images/Conceit_UsePlatformToObstructLight.png" width="750rem" alt="Conceit_UsePlatformToObstructLight">
+          <img src="images/Conceit_UsePlatformToObstructLight.png" width="80%" alt="Conceit_UsePlatformToObstructLight">
           <p><i>"Use Platform to Block Light" - Approved Blockout (Pre-Alpha)</i></p>
           <video controls="true" disablePictureInPicture loop muted playsinline preload="auto" class="video-responsive" poster="images/Conceit_UsePlatformToObstructLight_InGame.png">
               <source src="videos/Conceit_UsePlatformToObstructLight_Compressed.mp4" type="video/mp4">
@@ -171,13 +182,9 @@
         <div class=grid-element>
           <h3>Collaboration</h3>
         <p>I worked with the game director to establish Factory's major story beats and flow.
-          <br>I regularly updated levels based on design and general team feedback.</p>
+          <br>I regularly updated levels based on design, general team, and external playtest feedback.</p>
         </div>
 
-
-    <div style="margin-top: 200px; margin-bottom: 200px; margin-left: 20px; margin-right: 20px">
-        <h2 style="text-align: center;"> Looking for a game developer or designer? <a href="mailto:pdoriadev@gmail.com" target="_blank">Let’s talk →</a></h1>
-    </div>
 
     <!-- Footer -->
     <section id="footer">
@@ -192,24 +199,27 @@
         const gridElements = document.querySelectorAll('.grid-element');
         const isMobile = window.innerWidth <= 662;
 
+        for (gridElement of gridElements ){
+          collapser = gridElement.querySelector('collapser');
+        });
+
         if (!isMobile)
         {
             // Loop through each grid element
-            gridElements.forEach(gridElement => {
-                const video = gridElement.querySelector('video');
-                
-                // Ensure there's a video inside the grid element
-                if (video) {
-                    // For desktop: Play the video on hover
-                    gridElement.addEventListener('mouseenter', () => {
-                        video.play();
-                    });
+          for (const gridElement of gridElements ){
+            const video = gridElement.querySelector('video');
 
-                    gridElement.addEventListener('mouseleave', () => {
-                        video.pause();
-                    });
-                }
+            // Ensure there's a video inside the grid element
+            if (video == null) continue;
+            // For desktop: Play the video on hover
+            gridElement.addEventListener('mouseenter', () => {
+                video.play();
             });
+
+            gridElement.addEventListener('mouseleave', () => {
+                video.pause();
+            });
+          }
         }
 
         if (isMobile)
