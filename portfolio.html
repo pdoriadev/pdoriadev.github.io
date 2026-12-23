@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml"> <!-- type of html -->  
+
+
+<head>
+    <title>Peter Doria Portfolio</title> <!-- displayed for engine search results --> 
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" media="screen" href="css/style.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+
+<header>
+    <!-- Logo -->
+    <div class="logo">
+        <img src="images/PETER.png" width="75" alt="Peter Studios Logo">
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="main-navigation">
+        <h2>Peter Doria</h2>
+    </nav>
+
+    <!-- Contact Section -->
+    <div class="contact-icons">
+        <!-- Desktop Icons -->
+        <a href="https://www.linkedin.com/in/peterdoria/" target="_blank" aria-label="Linkedin">
+            <img src="images/linkedin.png" class="white-icon" alt="LinkedIn Icon" width="35" height="35">
+        </a>
+        <a href="https://github.com/pdoriadev/" target="_blank" aria-label="Github">
+            <img src="images/GitHub_Invertocat_White.png" class=white-icon" alt="Github Icon" width="35" height="35">
+        </a>
+        <a href="mailto:pdoriadev.com" target="_blank" aria-label="Email">
+            <img src="images/envelope.png" class="white-icon" alt="Email Icon" width="35" height="35">
+        </a>
+    </div>
+
+    <!-- Contact Dropdown for Mobile -->
+    <div class="contact-dropdown">
+        <button class="dropdown-toggle">Contact</button>
+        <div class="dropdown-content">
+            <a href="https://www.linkedin.com/in/peterdoria/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/pdoriadev/" target="_blank">GitHub</a>
+            <a href="mailto:pdoriadev@gmail.com" target="_blank">Email</a>
+        </div>
+    </div>
+</header>
+
+
+<body>
+
+
+    <!-- Design Process -->
+    <section id="Design Process" class="container">
+      <h1>Design Process - WaxHeart's <i>Factory</i> Area</h1>
+      <div>
+        <div class=grid-element>
+          <h2><i>"... Over lifetimes of additional construction, its metal and concrete grew into a deep abyss... Today, Factory is as if hell fell asleep - a limbo, rusting and grim." - excerpt from Factory High-level Description</i>
+        </div>
+
+        <!-- System Design -->
+        <div class=grid-element>
+          <h3>System Design</h3>
+          <p>I designed Factory's new puzzle mechanics and systems - iterating on feedback from design team.
+            <br>I wrote concise specs for engineering and concept art. I reviewed engineering features and concept sheets to achieve design goals.
+          </p>
+        </div>
+
+        <!-- Puzzles and Environments -->
+        <div class=grid-element>
+          <h3>From Layout To Blockout</h3>
+          <p>I designed Factory's puzzles and environments from layout to final blockout (excluding bonus puzzles).
+            <br> Examples Below:
+          </p>
+          <p>Layout - Simple Conceit - <i>"Use Platform To Block Light"</i></p>
+          <img src="images/Conceit_UsePlatformToObstructLight.png" width="80%" alt="Conceit_UsePlatformToObstructLight">
+          <p>Layout - Complex Conceit - <i>"Use Platform To Block Light to Create Safe Heat-up Area"</i></p>
+          <img src="images/Conceit_UsePlatformToBlockLightToCreateSafeHeatupArea.png" width="80%" alt="Conceit_UsePlatformToBlockLightToCreateSafeHeatupArea">
+          <p>Approved Blockout - Complex Conceit - (Pre-Alpha)
+            <br><pre>    Pre-puzzle monsters teach "You don't have to hold in your light here to be safe".</pre></p> <!-- <pre> preserves white-space -->
+          <video controls="true" disablePictureInPicture loop muted playsinline preload="auto" class="video-responsive" poster="images/Conceit_UsePlatformToObstructLight_InGame.png">
+            <source src="videos/Conceit_UsePlatformToObstructLight_Compressed.mp4#t=12,98" type="video/mp4"> </video> </div>
+        <!-- Art Savvy Generalist -->
+        <div class=grid-element>
+          <h3>Art Savvy Generalist</h3>
+          <p>Using in-house tools, I created unique setpieces with minimal direction to support WaxHeart's major themes and story beats.</p>
+          <p><i>The Slaughter Room (Pre-Alpha)</i></p>
+          <video controls="true" disablePictureInPicture loop muted playsinline preload="auto" class="video-responsive" poster="images/SlaughterRoom.png">
+            <source src="videos/SlaughterRoom.mp4#t=3,36" type="video/mp4">
+          </video>
+        </div>
+
+        <!-- Collaboration -->
+        <div class=grid-element>
+          <h3>Collaboration</h3>
+        <p>I worked with the game director to establish Factory's major story beats and flow.
+          <br>I regularly updated levels based on design, general team, and external playtest feedback.</p>
+        </div>
+
+
+    <!-- Footer -->
+    <section id="footer">
+        <div class="footer">
+            <span>&copy; 2026 Peter Doria</span>
+        </div>
+    </section>
+
+
+    <script>
+        // Select all grid elements
+        const gridElements = document.querySelectorAll('.grid-element');
+        const isMobile = window.innerWidth <= 662;
+
+        for (gridElement of gridElements ){
+          collapser = gridElement.querySelector('collapser');
+        });
+
+        if (!isMobile)
+        {
+            // Loop through each grid element
+          for (const gridElement of gridElements ){
+            const video = gridElement.querySelector('video');
+
+            // Ensure there's a video inside the grid element
+            if (video == null) continue;
+            // For desktop: Play the video on hover
+            gridElement.addEventListener('mouseenter', () => {
+                video.play();
+            });
+
+            gridElement.addEventListener('mouseleave', () => {
+                video.pause();
+            });
+          }
+        }
+
+        if (isMobile)
+        {
+            document.addEventListener("DOMContentLoaded", () => {
+                const videos = document.querySelectorAll("video");
+
+                const handleVideoPlayback = () => {
+                    videos.forEach((video) => {
+                        const rect = video.getBoundingClientRect();
+                        const isVisible = rect.top < window.innerHeight && rect.bottom > 0;
+
+                        if (isVisible) {
+                            if (video.paused) video.play(); // Play when video is visible
+                        } else {
+                            if (!video.paused) video.pause(); // Pause when video is not visible
+                        }
+                    });
+                };
+
+                // Run on page load and whenever the user scrolls
+                handleVideoPlayback();
+                window.addEventListener("scroll", handleVideoPlayback);
+
+                // Optional: Run on resize for better responsiveness
+                window.addEventListener("resize", handleVideoPlayback);
+            });
+        }
+    </script>
+
+
+</body>
+
+</html>

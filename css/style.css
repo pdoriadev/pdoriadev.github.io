@@ -1,6 +1,6 @@
 :root {
-    --accent-color: #0073e6; /* Accent color for links and hover effects */
-    --hover-accent-color: #82caff; /* Lighter accent color for hover */
+    --accent-color: #f9d27b; /* Accent color for links and hover effects */
+    --hover-accent-color: #0073e6; /* Lighter accent color for hover */
     --divider-color: #555555; /* Subtle divider color */
     --dark-background-color: #331518; /* Dark background color */
     --header-height: 60px; /* Define header height as a variable */
@@ -196,6 +196,8 @@ footer {
     border-top: 1px solid var(--divider-color);
 }
 
+
+/* Header */
 header {
     display: flex;
     justify-content: space-between;
@@ -203,7 +205,8 @@ header {
     padding: 0 1rem; /* Horizontal padding */
     background-color: var(--header-color);
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
-    color: #ffffff;
+    color: #dea300;
+    font-size: 1.5rem;
     position: fixed;
     top: 0;
     left: 0;
@@ -213,11 +216,6 @@ header {
     box-sizing: border-box; /* Includes padding in height calculation */
 }
 
-header .main-navigation h2 {
-    margin: 0;
-    border-bottom: none;
-    padding-top: 0.25em;
-}
 
 /* Logo */
 .logo {
@@ -227,17 +225,32 @@ header .main-navigation h2 {
 
 /* Navigation */
 .main-navigation h2 {
+    display: inline-flex;
     margin: 0;
-    color: #ffffff;
+    border-bottom: none;
+    padding-top: 0.25em;
+    color: #827c6b;
     font-size: 1.5rem;
 }
+
+.main-navigation a {
+    margin: 0 2rem;
+    color: #a08d5d;
+}
+
+.main-navigation p {
+    display: inline;
+    font-size: 1.5rem;
+    color: #827c6b;
+}
+
+
 
 /* Contact Icons (Desktop) */
 .contact-icons {
     display: flex;
     gap: 1rem;
 }
-
 
 .contact-icons a {
     display: flex;
